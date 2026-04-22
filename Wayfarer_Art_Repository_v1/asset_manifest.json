@@ -1,0 +1,25 @@
+{
+  "project": "Wayfarer Art Repository",
+  "version": "v1",
+  "tile_size": 32,
+  "style": "Moody Mythic Fantasy / high-quality pixel",
+  "folders": {
+    "assets/terrain/trees": [
+      "pine_bright_32.png",
+      "pine_mythic_32.png",
+      "oak_mythic_32.png",
+      "dead_tree_32.png"
+    ],
+    "assets/terrain/water": [
+      "deep_water_32.png",
+      "shallow_water_32.png"
+    ],
+    "assets/terrain/grass": [
+      "shadow_grass_32.png",
+      "moss_grass_32.png"
+    ],
+    "assets/terrain/roads": [
+      "worn_path_32.png"
+    ]
+  }
+}
